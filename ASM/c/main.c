@@ -27,6 +27,7 @@
 #include "enemy_spawn_shuffle.h"
 #include "ovl_kaleidoscope.h"
 #include "objects.h"
+#include "displaygrottoname.h"
 
 void Gameplay_InitSkybox(z64_game_t* globalCtx, int16_t skyboxId);
 
@@ -70,6 +71,8 @@ void after_game_state_update() {
         draw_illegal_model_text(&rando_overlay_db);
         draw_input_viewer(&rando_overlay_db);
         display_song_name(&rando_overlay_db);
+        DisplayGrottoName(&rando_overlay_db);
+
 #if DEBUG_MODE
         debug_utilities(&debug_db);
 #endif

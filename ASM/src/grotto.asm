@@ -64,6 +64,9 @@ scene_exit_hook:
     lhu     t6, 0x0000(t1)          ; use the entrance index from the grotto exit list for that grotto
 
 @@return:
+    la      t0, DISPLAY_GROTTO_TIMER ; zero in case insta-exiting grotto/GFF (set on player init)
+    sb      zero, 0x0000(t0)
+
     addiu   t7, zero, 0x0002        ; displaced code
     sh      t6, 0x1E1A(at)          ; set the next entrance index in global context
 

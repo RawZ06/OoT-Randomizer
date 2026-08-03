@@ -4,6 +4,7 @@
 #include "item_effects.h"
 #include "actor.h"
 #include "player.h"
+#include "displaygrottoname.h"
 
 extern uint32_t zarena_maxFree;
 extern uint32_t zarena_free;
@@ -432,6 +433,8 @@ void draw_debug_menu(z64_disp_buf_t* db) {
 
                     z64_game.scene_load_flag = 0x14;
                     z64_game.fadeout_transition = 0x02;
+                    CURRENT_GROTTO_ID = 0xFF;
+                    DISPLAY_GROTTO_TIMER = 0;
                     show_warp_menu = 0;
                 }
             }
@@ -500,6 +503,8 @@ void draw_debug_menu(z64_disp_buf_t* db) {
                             z64_file.respawn[RESPAWN_MODE_RETURN].roomIndex = room->room_index;
                             z64_file.respawn_flag = 2;
                             z64_game.scene_load_flag = 0x14;
+                            CURRENT_GROTTO_ID = 0xFF;
+                            DISPLAY_GROTTO_TIMER = 0;
                             show_warp_menu = 0;
                         }
                     }
@@ -523,6 +528,8 @@ void draw_debug_menu(z64_disp_buf_t* db) {
                         z64_game.entrance_index = d->entrance_index;
                         z64_game.scene_load_flag = 0x14;
                         z64_game.fadeout_transition = 0x02;
+                        CURRENT_GROTTO_ID = 0xFF;
+                        DISPLAY_GROTTO_TIMER = 0;
                         show_warp_menu = 0;
                     }
                     break;
@@ -545,6 +552,8 @@ void draw_debug_menu(z64_disp_buf_t* db) {
                         z64_game.entrance_index = d->entrance_index;
                         z64_game.scene_load_flag = 0x14;
                         z64_game.fadeout_transition = 0x02;
+                        CURRENT_GROTTO_ID = 0xFF;
+                        DISPLAY_GROTTO_TIMER = 0;
                         show_warp_menu = 0;
                     }
                     break;
