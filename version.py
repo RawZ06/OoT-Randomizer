@@ -1,17 +1,17 @@
 __version__ = '9.0.2'
 
 # This is a supplemental version number for branches based off of main dev.
-supplementary_version = 25
+supplementary_version = 1
 
 # Pick a unique identifier byte for your fork if you are intending to have a long-lasting branch.
 # This will be 0x00 for main releases and 0x01 for main dev.
 branch_identifier = 0x46
 
 # URL to your branch on GitHub.
-branch_url = 'https://github.com/rrealmuto/OoT-Randomizer/tree/Dev-Rob'
+branch_url = 'https://github.com/RawZ06/OoT-Randomizer/tree/Dev-RZ'
 
 # This is named __version__ at the top for compatability with older versions trying to version check.
 base_version = __version__
 
 # And finally, the completed version string. This is what is displayed and used for salting seeds.
-__version__ = f'{base_version} Rob-E{supplementary_version}'
+__version__ = f'{base_version} RawZ-{supplementary_version}'
